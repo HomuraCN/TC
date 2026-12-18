@@ -11,7 +11,7 @@ public class TestAlgorithm1 {
     @Test
     void test(){
         // 1. 初始化原三元背景
-        String filePath = "D:\\H\\Code\\Java\\TC\\src\\main\\java\\datasets\\context.txt"; // 请替换为实际包含例1数据的文件路径
+        String filePath = "D:\\code\\TC\\src\\main\\java\\datasets\\random\\origin\\randomContext.txt"; // 请替换为实际包含例1数据的文件路径
 
         Tradic tradic = null;
         try {
@@ -33,9 +33,9 @@ public class TestAlgorithm1 {
         System.out.println("原背景三元概念总数: " + oldConcepts.size());
 
         // 3. 设定新增的三元组 (论文 例2 新增 (3, 4, 1))
-        int newX = 2;
-        int newY = 2;
-        int newZ = 1;
+        int newX = 3;
+        int newY = 9;
+        int newZ = 4;
         System.out.println("\n新增三元组: (" + newX + ", " + newY + ", " + newZ + ")");
 
         long startTime = System.currentTimeMillis();
@@ -69,14 +69,14 @@ public class TestAlgorithm1 {
         System.out.println("增量更新耗时: " + (endTime - startTime) + " ms");
 
         // 结果输出
-        for (TriadicConcept c : finalConcepts) {
-            System.out.println(c);
-        }
+//        for (TriadicConcept c : finalConcepts) {
+//            System.out.println(c);
+//        }
     }
 
     @Test
     void test2_2(){
-        String filePath = "D:\\H\\Code\\Java\\TC\\src\\main\\java\\datasets\\random\\origin\\randomContext.txt";
+        String filePath = "D:\\code\\TC\\src\\main\\java\\datasets\\random\\origin\\randomContext.txt";
 
         Tradic tradic = null;
         try {
@@ -95,7 +95,7 @@ public class TestAlgorithm1 {
         List<TriadicConcept> oldConcepts = TriadicConceptGenerator2.getAllTriadicConcepts(tradic, context);
         System.out.println("原背景三元概念总数: " + oldConcepts.size());
 
-        int newX = 1; int newY = 2; int newZ = 3;
+        int newX = 8; int newY = 5; int newZ = 3;
         System.out.println("\n[定理 2_2] 新增三元组: (" + newX + ", " + newY + ", " + newZ + ")");
 
         long startTime = System.currentTimeMillis();
@@ -121,14 +121,14 @@ public class TestAlgorithm1 {
         System.out.println("最新三元概念总数: " + finalConcepts.size());
         System.out.println("增量更新耗时: " + (System.currentTimeMillis() - startTime) + " ms");
 
-        for (TriadicConcept c : finalConcepts) {
-            System.out.println(c);
-        }
+//        for (TriadicConcept c : finalConcepts) {
+//            System.out.println(c);
+//        }
     }
 
     @Test
     void test2_3(){
-        String filePath = "D:\\H\\Code\\Java\\TC\\src\\main\\java\\datasets\\random\\origin\\randomContext.txt";
+        String filePath = "D:\\code\\TC\\src\\main\\java\\datasets\\random\\origin\\randomContext.txt";
 
         Tradic tradic = null;
         try {
@@ -146,7 +146,7 @@ public class TestAlgorithm1 {
         System.out.println("计算原背景的三元概念");
         List<TriadicConcept> oldConcepts = TriadicConceptGenerator1.getAllTriadicConcepts(tradic, context);
 
-        int newX = 1; int newY = 2; int newZ = 3;
+        int newX = 87; int newY = 5; int newZ = 1;
         System.out.println("\n[定理 2_3] 新增三元组: (" + newX + ", " + newY + ", " + newZ + ")");
 
         long startTime = System.currentTimeMillis();
@@ -172,8 +172,8 @@ public class TestAlgorithm1 {
         System.out.println("最新三元概念总数: " + finalConcepts.size());
         System.out.println("增量更新耗时: " + (System.currentTimeMillis() - startTime) + " ms");
 
-        for (TriadicConcept c : finalConcepts) {
-            System.out.println(c);
-        }
+//        for (TriadicConcept c : finalConcepts) {
+//            System.out.println(c);
+//        }
     }
 }
